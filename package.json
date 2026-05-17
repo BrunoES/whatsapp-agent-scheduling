@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-agent-scheduling",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrunoES/whatsapp-agent-scheduling.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BrunoES/whatsapp-agent-scheduling/issues"
+  },
+  "homepage": "https://github.com/BrunoES/whatsapp-agent-scheduling#readme",
+  "description": "",
+  "dependencies": {
+    "ollama": "^0.6.3"
+  }
+}
